@@ -1,0 +1,126 @@
+
+body {
+  background-color: #cccccc;
+  font-family: Arial, sans-serif;
+  font-size: 13px;
+  margin: 0;
+  padding: 30px;
+}
+
+
+#contenedor {
+  width: 600px;
+  margin: 0 auto;
+  background-color: #ffffff;
+  border: 1px solid #999999;
+}
+
+
+#encabezado {
+  background-color: rgb(8, 54, 8);
+  text-align: center;
+  padding: 12px;
+}
+
+#encabezado h1 {
+  color: #ffffff;
+  font-size: 18px;
+  margin: 0;
+}
+
+#encabezado h2 {
+  color: yellow;
+  font-size: 14px;
+  margin: 4px 0 0 0;
+  font-weight: normal;
+}
+
+
+#contenido {
+  padding: 15px;
+}
+
+
+.seccion {
+  margin-bottom: 12px;
+}
+
+.seccion p {
+  text-align: justify;
+  line-height: 1.6;
+  margin: 0;
+}
+
+
+.foto-izquierda {
+  float: left;
+  width: 180px;
+  height: 250px;
+  object-fit: cover;
+  margin: 0 12px 8px 0;
+  border: 2px solid #999999;
+}
+
+.foto-derecha {
+  float: right;
+  width: 180px;
+  height: 250px;
+  object-fit: cover;
+  margin: 0 0 8px 12px;
+  border: 2px solid #999999;
+}
+
+.clearfix::after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+.rojo {
+  color: #cc0000;
+}
+
+
+#titulo-bandera {
+  text-align: center;
+  margin: 10px 0;
+}
+
+#titulo-bandera h3 {
+  color:green;
+  font-size: 20px;
+  font-style: italic;
+  font-weight: bold;
+  margin: 0;
+}
+
+
+#div-bandera {
+  text-align: center;
+  margin-top: 12px;
+}
+
+#foto-bandera {
+  width: 320px;
+  height: 200px;
+  object-fit: cover;
+  border: 2px solid #999999;
+}
+
+#pie {
+  background-color: rgb(16, 61, 16);
+  text-align: center;
+  padding: 10px;
+  margin-top: 5px;
+}
+
+#pie p {
+  color: green;
+  font-size: 13px;
+  margin: 0 0 4px 0;
+  font-weight: bold;
+}
+
+#pie a {
+    color: white;
+}
